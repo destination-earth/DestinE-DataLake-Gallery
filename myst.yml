@@ -10,8 +10,6 @@ project:
     children:
     - file: production/STACK/DEDL_StackService_Dask.ipynb
       hidden: true
-    - file: production/STACK/ExtremeDT_DataCube.ipynb
-      hidden: true
     - file: production/STACK/STACK-Dask-101.ipynb
       hidden: true
     - file: production/STACK/STACK-Python-Client-Dask.ipynb
@@ -52,6 +50,8 @@ project:
     - file: production/HDA/DestinE_Digital_Twins/ClimateDT-ParameterPlotter.ipynb
       hidden: true
     - file: production/HDA/DestinE_Digital_Twins/ClimateDT-ROISelectionandDataAnalysis.ipynb
+      hidden: true
+    - file: production/HDA/DestinE_Digital_Twins/DEDL-HDA-DigitalTwins_DataAccess-case_study.ipynb
       hidden: true
     - file: production/HDA/DestinE_Digital_Twins/DEDL-HDA-EO.ECMWF.DAT.DT_CLIMATE-Series.ipynb
       hidden: true
@@ -149,6 +149,8 @@ project:
     hidden: true
   - file: galleries_by_tag/tag-digital-twin.md
     hidden: true
+  - file: galleries_by_tag/tag-earth-data-hub.md
+    hidden: true
   - file: galleries_by_tag/tag-earthkit.md
     hidden: true
   - file: galleries_by_tag/tag-ecmwf.md
@@ -208,6 +210,8 @@ project:
   - file: galleries_by_tag/tag-mtg.md
     hidden: true
   - file: galleries_by_tag/tag-olci.md
+    hidden: true
+  - file: galleries_by_tag/tag-polytope.md
     hidden: true
   - file: galleries_by_tag/tag-pyaviso.md
     hidden: true

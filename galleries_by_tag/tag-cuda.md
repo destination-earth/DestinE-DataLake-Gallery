@@ -22,6 +22,7 @@
 {button}`DEFAIR </galleries_by_tag/tag-defair.md>`
 {button}`DestineLab </galleries_by_tag/tag-destinelab.md>`
 {button}`Digital Twin </galleries_by_tag/tag-digital-twin.md>`
+{button}`Earth Data Hub </galleries_by_tag/tag-earth-data-hub.md>`
 {button}`earthkit </galleries_by_tag/tag-earthkit.md>`
 {button}`ECMWF </galleries_by_tag/tag-ecmwf.md>`
 {button}`EDLST </galleries_by_tag/tag-edlst.md>`
@@ -52,6 +53,7 @@
 {button}`MTG FCI </galleries_by_tag/tag-mtg-fci.md>`
 {button}`MTG Lightning Imager </galleries_by_tag/tag-mtg-lightning-imager.md>`
 {button}`OLCI </galleries_by_tag/tag-olci.md>`
+{button}`Polytope </galleries_by_tag/tag-polytope.md>`
 {button}`pyaviso </galleries_by_tag/tag-pyaviso.md>`
 {button}`PyTorch </galleries_by_tag/tag-pytorch.md>`
 {button}`Queryables </galleries_by_tag/tag-queryables.md>`

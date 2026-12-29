@@ -22,6 +22,7 @@
 {button}`DEFAIR </galleries_by_tag/tag-defair.md>`
 {button}`DestineLab </galleries_by_tag/tag-destinelab.md>`
 {button}`Digital Twin </galleries_by_tag/tag-digital-twin.md>`
+{button}`Earth Data Hub </galleries_by_tag/tag-earth-data-hub.md>`
 {button}`earthkit </galleries_by_tag/tag-earthkit.md>`
 {button}`ECMWF </galleries_by_tag/tag-ecmwf.md>`
 {button}`EDLST </galleries_by_tag/tag-edlst.md>`
@@ -52,6 +53,7 @@
 {button}`MTG FCI </galleries_by_tag/tag-mtg-fci.md>`
 {button}`MTG Lightning Imager </galleries_by_tag/tag-mtg-lightning-imager.md>`
 {button}`OLCI </galleries_by_tag/tag-olci.md>`
+{button}`Polytope </galleries_by_tag/tag-polytope.md>`
 {button}`pyaviso </galleries_by_tag/tag-pyaviso.md>`
 {button}`PyTorch </galleries_by_tag/tag-pytorch.md>`
 {button}`Queryables </galleries_by_tag/tag-queryables.md>`
@@ -111,6 +113,19 @@
       <span class="tag">STACK</span><span class="tag">Dask</span><span class="tag">Cluster</span>
     </div>
     <a href="../production/STACK/STACK-Dask-101.ipynb" style="text-decoration: none; color: #1d70b8; font-weight: bold;">View Notebook</a>
+  </div>
+</div>
+<div class="notebook-card" data-tags="HDA Polytope Earth Data Hub ECMWF Digital Twin Dask" style="display: flex; align-items: flex-start; border: 1px solid #cddff1; border-radius: 6px; padding: 14px 20px; background-color: #f9fbfe; box-shadow: 1px 1px 4px #dfeaf5;">
+  <div style="width: 100px; height: 100px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background-color: #fff; border: 1px solid #e0eaf5; border-radius: 6px; overflow: hidden; margin-right: 32px;">
+    <img src="../img/EUMETSAT-icon.png" alt="Notebook Thumbnail" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+  </div>
+  <div style="flex: 1;">
+    <strong>Accessing the DestinE Digital Twins</strong><br>
+    Which way of accessing DT data fits your needs? A case study demonstration.
+    <div style="margin: 6px 0;">
+      <span class="tag">HDA</span><span class="tag">Polytope</span><span class="tag">Earth Data Hub</span><span class="tag">ECMWF</span><span class="tag">Digital Twin</span><span class="tag">Dask</span>
+    </div>
+    <a href="../production/HDA/DestinE_Digital_Twins/DEDL-HDA-DigitalTwins_DataAccess-case_study.ipynb" style="text-decoration: none; color: #1d70b8; font-weight: bold;">View Notebook</a>
   </div>
 </div>
 </div>
